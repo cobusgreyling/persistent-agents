@@ -1,0 +1,35 @@
+name: Commit header image
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - assets/header.png.b64
+
+permissions:
+  contents: write
+
+jobs:
+  commit-png:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode and commit the PNG
+        run: |
+          set -euo pipefail
+          base64 -d assets/header.png.b64 > assets/header.png
+          python3 - << 'PY'
+          from pathlib import Path
+          b = Path("assets/header.png").read_bytes()
+          assert b.startswith(b"\x89PNG\r\n\x1a\n"), b[:8]
+          print(len(b))
+          PY
+          git config user.name "Cobus Greyling"
+          git config user.email "greyling.cobus@gmail.com"
+          git add assets/header.png
+          if git diff --cached --quiet; then
+            echo "PNG already committed"
+            exit 0
+          fi
+          git commit -m "Add the README header image."
+          git push

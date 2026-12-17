@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Persistent agents</title>
+<style>
+  html, body { margin: 0; background: #0B0D10; }
+  .banner {
+    width: 1600px;
+    height: 440px;
+    box-sizing: border-box;
+    background: #0B0D10;
+    padding: 42px 72px 36px 88px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #F3F0E8;
+  }
+  .bar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 14px;
+    background: #E2B15A;
+  }
+  .kicker {
+    color: #E2B15A;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 14px 0 0;
+    color: #F3F0E8;
+    font-size: 72px;
+    line-height: 0.95;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+  }
+  .sub {
+    margin-top: 16px;
+    color: #C8C2B6;
+    font-size: 26px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  .row {
+    display: flex;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .card {
+    flex: 1;
+    background: #14181D;
+    border: 1px solid rgba(243, 240, 232, 0.16);
+    border-radius: 10px;
+    padding: 14px 16px 16px;
+    box-sizing: border-box;
+    min-width: 0;
+  }
+  .num {
+    color: #E2B15A;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+  }
+  .name {
+    margin-top: 6px;
+    color: #F3F0E8;
+    font-size: 28px;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="bar"></div>
+    <div>
+      <div class="kicker">Unofficial field guide</div>
+      <h1>Persistent agents</h1>
+      <div class="sub">Five primitives around the model. It sleeps, wakes, writes state, and sleeps again.</div>
+    </div>
+    <div class="row">
+      <div class="card"><div class="num">01</div><div class="name">Event inbox</div></div>
+      <div class="card"><div class="num">02</div><div class="name">Timers</div></div>
+      <div class="card"><div class="num">03</div><div class="name">Memory</div></div>
+      <div class="card"><div class="num">04</div><div class="name">Permissions</div></div>
+      <div class="card"><div class="num">05</div><div class="name">Outbox</div></div>
+    </div>
+  </div>
+</body>
+</html>
