@@ -1,3 +1,5 @@
+![Persistent agents. Five primitives around the model: event inbox, timers, memory, permissions, and outbox.](https://cdn.jsdelivr.net/gh/cobusgreyling/persistent-agents@main/assets/header.png)
+
 # Persistent agents
 
 A field guide to agents that keep working after the chat ends.
